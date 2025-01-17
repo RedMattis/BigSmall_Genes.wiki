@@ -1,5 +1,5 @@
-&nbsp; | Description | Data<br>![Data](https://raw.githubusercontent.com/wiki/RedMattis/BigSmall_Genes/uploads/GeneProps/data_dummy.png)
-:---:|------|-------
+&nbsp; | Description | Data
+:---:|:------|:------
 ![Greater deathlessness](https://raw.githubusercontent.com/wiki/RedMattis/BigSmall_Genes/uploads/GeneDef/BS_Gene_FastDeathless_Endogene.png)<br>Greater deathlessness | Carriers of this gene can survive what is normally lethal injuries even for the deathless. Every now and then they will get a stack of Death Refusal (max 1). | ![CPX_5](https://raw.githubusercontent.com/wiki/RedMattis/BigSmall_Genes/uploads/GeneProps/5/Complexity.png)<br>![ARC_1](https://raw.githubusercontent.com/wiki/RedMattis/BigSmall_Genes/uploads/GeneProps/1/Archite.png)
 ![Ghoulish head](https://raw.githubusercontent.com/wiki/RedMattis/BigSmall_Genes/uploads/GeneDef/BS_GhoulHeaded_Endogene.png)<br>Ghoulish head | Carriers of this gene have ghoulish heads.<br><br>Can be overriden by jaw genes. | ![CPX_0](https://raw.githubusercontent.com/wiki/RedMattis/BigSmall_Genes/uploads/GeneProps/0/Complexity.png)
 ![Messy-haired](https://raw.githubusercontent.com/wiki/RedMattis/BigSmall_Genes/uploads/GeneDef/BS_GhoulHaired_Endogene.png)<br>Messy-haired | Carriers of this gene grow creepy hair. | ![CPX_0](https://raw.githubusercontent.com/wiki/RedMattis/BigSmall_Genes/uploads/GeneProps/0/Complexity.png)
