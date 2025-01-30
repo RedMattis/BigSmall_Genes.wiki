@@ -1,4 +1,4 @@
-# Big and Small - Content Mods
+# Big and Small - Genes & More
 
 Welcome to the Big and Small_Genes wiki!
 
